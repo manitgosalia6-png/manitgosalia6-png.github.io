@@ -1,0 +1,61 @@
+/* Main Header Container */
+header.amazon-header {
+  background-color: #131921; /* Amazon signature dark navy/black */
+  color: #FFFFFF;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  padding: 10px 20px;
+}
+
+/* Store Logo / Brand Name */
+header.amazon-header .logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* Optional '.com' or accent text in logo */
+header.amazon-header .logo span {
+  color: #FF9900; /* Amazon signature orange */
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* Two-line Header Links (e.g., "Hello, Sign in" / "Account & Lists") */
+header.amazon-header .nav-line-1 {
+  display: block;
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  color: #CCCCCC;
+  line-height: 1.1;
+}
+
+header.amazon-header .nav-line-2 {
+  display: block;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+/* Sub-Navigation Bar (Categories, Today's Deals, etc.) */
+nav.amazon-subnav {
+  background-color: #232F3E; /* Amazon secondary dark slate */
+  font-family: 'Inter', Arial, sans-serif;
+  padding: 8px 20px;
+}
+
+nav.amazon-subnav a {
+  color: #FFFFFF;
+  font-size: 0.875rem; /* 14px */
+  font-weight: 500;
+  text-decoration: none;
+  margin-right: 16px;
+}
+
+nav.amazon-subnav a:hover {
+  outline: 1px solid #FFFFFF;
+  padding: 4px 6px;
+  border-radius: 2px;
+}
